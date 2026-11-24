@@ -1,0 +1,8 @@
+{
+	"key.category.seismicsense.main": "Seismic Sense",
+	"key.seismicsense.toggle": "Toggle Seismic Sense",
+	"key.seismicsense.settings": "Seismic Sense Settings",
+	"key.seismicsense.stomp": "Stomp",
+	"seismicsense.message.on": "Seismic Sense: ON",
+	"seismicsense.message.off": "Seismic Sense: OFF"
+}

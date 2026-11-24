@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[62,)"
+license="MIT"
+
+[[mods]]
+modId="seismicsense"
+version="${mod_version}"
+displayName="Seismic Sense"
+authors="GunnaTheEvil"
+clientSideOnly=true
+displayTest="IGNORE_ALL_VERSION"
+description='''Feel the world through the ground. Toggle seismic sense: the world goes dark, and vibrations from footsteps, stomps and impacts ripple through the terrain, revealing what they touch.'''
+
+[[dependencies.seismicsense]]
+	modId="forge"
+	mandatory=true
+	versionRange="[62,)"
+	ordering="NONE"
+	side="CLIENT"
+
+[[dependencies.seismicsense]]
+	modId="minecraft"
+	mandatory=true
+	versionRange="[26.1,26.1.2]"
+	ordering="NONE"
+	side="CLIENT"

@@ -1,0 +1,28 @@
+# Gradle / build output (recreated by every build)
+.gradle/
+build/
+out/
+run/
+runs/
+jars/
+build-log.txt
+
+# Fabric Loom / ForgeGradle / NeoForge generated stuff
+.architectury-transformer/
+remappedSrc/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

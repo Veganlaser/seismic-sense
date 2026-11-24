@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "seismicsense",
+	"version": "${version}",
+	"name": "Seismic Sense",
+	"description": "Feel the world through the ground. Toggle seismic sense: the world goes dark, and vibrations from footsteps, stomps and impacts ripple through the terrain, revealing what they touch.",
+	"authors": ["GunnaTheEvil"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.seismicsense.fabric.SeismicFabric"],
+		"modmenu": ["com.seismicsense.fabric.SeismicModMenu"]
+	},
+	"mixins": [
+		{
+			"config": "seismicsense.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
